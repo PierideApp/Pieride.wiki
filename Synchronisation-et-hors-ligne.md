@@ -41,4 +41,4 @@ Quand le service ne répond pas, ou que tu n'as pas de connexion, Piéride affic
 
 ## Pas de synchronisation quand l'app est fermée
 
-Pour l'instant, Piéride ne se synchronise qu'app ouverte. La synchronisation en arrière-plan et les notifications arrivent dans une étape ultérieure (voir [Feuille de route]()).
+Pour l'instant, Piéride ne se synchronise qu'app ouverte. La synchronisation en arrière-plan et les notifications arrivent dans une étape ultérieure.
