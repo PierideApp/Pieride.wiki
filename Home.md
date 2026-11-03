@@ -9,7 +9,7 @@ Cette documentation s'adresse à deux publics : **toi qui utilises Piéride** et
 ## Pour utiliser Piéride
 
 - [Installation](https://github.com/PierideApp/Pieride/wiki/Installation) : Prérequis et lancement
-- [Premiers pas]() : Créer ton premier compte, connecter PRONOTE
+- [Premiers pas](https://github.com/PierideApp/Pieride/wiki/Premiers-pas) : Créer ton premier compte, connecter PRONOTE
 - [Comptes et service]() : Plusieurs comptes, reconnexion, suppression
 - [Modules]() : Ce que fait chaque page de la barre latérale
 - [Paramètres]() : Toutes les catégories
