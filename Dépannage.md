@@ -1,4 +1,4 @@
-Cette page regroupe les problèmes qu'on rencontre le plus souvent. Pour un bug qui n'est pas ici, ouvre une issue avec le modèle « Bug » en joignant le journal (voir [Contribuer]()).
+Cette page regroupe les problèmes qu'on rencontre le plus souvent. Pour un bug qui n'est pas ici, ouvre une issue avec le modèle « Bug » en joignant le journal (voir [Contribuer](https://github.com/PierideApp/Pieride/wiki/Contribuer)).
 
 ## La connexion PRONOTE échoue
 
