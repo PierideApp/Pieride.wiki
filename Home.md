@@ -13,16 +13,15 @@ Cette documentation s'adresse à deux publics : **toi qui utilises Piéride** et
 - [Comptes et service](https://github.com/PierideApp/Pieride/wiki/Comptes-et-services) : Plusieurs comptes, reconnexion, suppression
 - [Modules](https://github.com/PierideApp/Pieride/wiki/Modules) : Ce que fait chaque page de la barre latérale
 - [Paramètres](https://github.com/PierideApp/Pieride/wiki/Param%C3%A8tres) : Toutes les catégories
-- [Raccourcis clavier]()
-- [Synchronisation et hors ligne]()
-- [Confidentialité et sécurité]() : Où sont tes données, ce qui sort de ton ordinateur
-- [Services]() : Ce qui est disponible et ce qui arrive
-- [Dépannage]() : Les problèmes connus et leurs solutions
-- [Glossaire]()
+- [Raccourcis clavier](https://github.com/PierideApp/Pieride/wiki/Raccourcis-clavier)
+- [Synchronisation et hors ligne](https://github.com/PierideApp/Pieride/wiki/Synchronisation-et-hors-ligne)
+- [Confidentialité et sécurité](https://github.com/PierideApp/Pieride/wiki/Confidentialit%C3%A9-et-s%C3%A9curis%C3%A9) : Où sont tes données, ce qui sort de ton ordinateur
+- [Services](https://github.com/PierideApp/Pieride/wiki/Services) : Ce qui est disponible et ce qui arrive
+- [Dépannage](https://github.com/PierideApp/Pieride/wiki/D%C3%A9pannage) : Les problèmes connus et leurs solutions
 
 ## Pour contribuer
 
-- [Contribuer]() : Issues, branches, commits, reviews
+- [Contribuer](https://github.com/PierideApp/Pieride/wiki/Contribuer) : Issues, branches, commits, reviews
 - [Architecture]() : Les couches de l'application et leurs règles
 - [Structure du code]() : Où trouver quoi ?
 - [Ajouter un service]()
