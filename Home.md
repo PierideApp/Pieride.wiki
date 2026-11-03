@@ -4,7 +4,7 @@ Piéride est une application de bureau (Windows, MacOS, Linux) qui réunit ta vi
 
 Cette documentation s'adresse à deux publics : **toi qui utilises Piéride** et **toi qui veux le développer ou y contribuer**.
 
-> **État du projet :** Piéride est en cours de développement. Il n'y a pas encore de version à télécharger. Le service PRONOTE est le seul branché pour l'instant. Les autres services sont prévus (voir [Feuille de route]()).
+> **État du projet :** Piéride est en cours de développement. Il n'y a pas encore de version à télécharger. Le service PRONOTE est le seul branché pour l'instant. Les autres services sont prévus.
 
 ## Pour utiliser Piéride
 
