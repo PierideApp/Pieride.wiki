@@ -33,7 +33,7 @@ Un **compte hors ligne** n'a aucun service. Il affiche l'Accueil et les événem
 
 ## Ensuite
 
-- La barre latérale liste les pages disponibles pour ton compte (voir [Modules]()).
-- `Ctrl/⌘ K` ouvre la palette de commandes, pour aller partout au clavier (voir [Raccourcis clavier]()).
-- `Ctrl/⌘ ,` ouvre les [Paramètres]().
-- Pour ajouter un autre compte ou gérer les services liés, voir [Comptes et services]().
+- La barre latérale liste les pages disponibles pour ton compte (voir [Modules](https://github.com/PierideApp/Pieride/wiki/Modules)).
+- `Ctrl/⌘ + K` ouvre la palette de commandes, pour aller partout au clavier (voir [Raccourcis clavier](https://github.com/PierideApp/Pieride/wiki/Raccourcis-clavier)).
+- `Ctrl/⌘ + ,` ouvre les [Paramètres](https://github.com/PierideApp/Pieride/wiki/Param%C3%A8tres).
+- Pour ajouter un autre compte ou gérer les services liés, voir [Comptes et services](https://github.com/PierideApp/Pieride/wiki/Comptes-et-services).
