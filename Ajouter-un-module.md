@@ -37,6 +37,6 @@ Ajoute la clé `modules.monmodule` dans `src/locales/fr.json` et `src/locales/en
 ## 5. Le reste
 
 - Mets à jour le tableau de `docs/modules.md`.
-- Mets à jour la page [Modules](Modules) du wiki.
+- Mets à jour la page [Modules](https://github.com/PierideApp/Pieride/wiki/Modules) du wiki.
 - Ajoute le module aux listes de choix des modèles d'issues (`bug.yml` et `feature.yml`, dans `.github/ISSUE_TEMPLATE/`).
 - Pour l'ordre et le masquage dans la barre latérale, rien à faire : les Paramètres le gèrent pour tous les modules.
