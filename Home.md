@@ -1,0 +1,37 @@
+# Piéride : documentation
+
+Piéride est une application de bureau (Windows, MacOS, Linux) qui réunit ta vie scolaire : emploi du temps, devoirs, notes, actualités et assiduité, venus de PRONOTE et plus tard, d'autres services scolaires et de cantine.
+
+Cette documentation s'adresse à deux publics : **toi qui utilises Piéride** et **toi qui veux le développer ou y contribuer**.
+
+> **État du projet :** Piéride est en cours de développement. Il n'y a pas encore de version à télécharger. Le service PRONOTE est le seul branché pour l'instant. Les autres services sont prévus (voir [Feuille de route]()).
+
+## Pour utiliser Piéride
+
+- [Installation]() : Prérequis et lancement
+- [Premiers pas]() : Créer ton premier compte, connecter PRONOTE
+- [Comptes et service]() : Plusieurs comptes, reconnexion, suppression
+- [Modules]() : Ce que fait chaque page de la barre latérale
+- [Paramètres]() : Toutes les catégories
+- [Raccourcis clavier]()
+- [Synchronisation et hors ligne]()
+- [Confidentialité et sécurité]() : Où sont tes données, ce qui sort de ton ordinateur
+- [Services]() : Ce qui est disponible et ce qui arrive
+- [Dépannage]() : Les problèmes connus et leurs solutions
+- [Glossaire]()
+
+## Pour contribuer
+
+- [Contribuer]() : Issues, branches, commits, reviews
+- [Architecture]() : Les couches de l'application et leurs règles
+- [Structure du code]() : Où trouver quoi ?
+- [Ajouter un service]()
+- [Ajouter un module]()
+- [Base de données]() : Schéma, migrations
+- [Tauri et Rust]() : Commandes, permissions, réseau
+- [Conventions et qualité]() : Typescript, React, styles, traductions, tests
+
+## Référence
+
+- [Feuille de route]()
+- [Licence et crédits]() 
