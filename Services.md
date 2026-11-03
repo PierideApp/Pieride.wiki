@@ -28,7 +28,7 @@ Un service déclare des **capacités** (capabilities). Chaque capacité active u
 | `GRADES`     | périodes, notes, moyennes                  | Notes                                         |
 | `NEWS`       | actualités                                 | Actualités                                    |
 | `ATTENDANCE` | absences et retards                        | Assiduité                                     |
-| `CANTEEN_*`  | solde, historique, réservations de cantine | pas encore affichés (voir [Modules](Modules)) |
+| `CANTEEN_*`  | solde, historique, réservations de cantine | pas encore affichés (voir [Modules](https://github.com/PierideApp/Pieride/wiki/Modules)) |
 
 Un service ne fournit que ce qu'il sait faire. Piéride n'affiche pas encore les données de cantine, même quand un service les fournit.
 
