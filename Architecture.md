@@ -48,9 +48,9 @@ Le Rust fait seulement :
 
 1. **Une donnée scolaire passe toujours par l'AccountManager.** Un écran ne parle jamais à un service.
 2. **Écran → hook de données → AccountManager.** Le hook lit la base ; l'AccountManager la remplit.
-3. **Un nouveau service = un dossier** dans `src/services/` qui implémente `SchoolServicePlugin` et déclare ses capacités.
-4. **Un nouveau module = un dossier** dans `src/modules/` et une ligne dans `registry.ts`.
-5. **Toute modification du schéma = une migration.** Voir [Base de données]().
+3. **Un nouveau service = un dossier** dans `src/services/` qui implémente `SchoolServicePlugin` et déclare ses capacités (voir [Ajouter un service](https://github.com/PierideApp/Pieride/wiki/Ajouter-un-service)).
+4. **Un nouveau module = un dossier** dans `src/modules/` et une ligne dans `registry.ts` (voir [Ajouter un module](https://github.com/PierideApp/Pieride/wiki/Ajouter-un-module)).
+5. **Toute modification du schéma = une migration.** Voir [Base de données](https://github.com/PierideApp/Pieride/wiki/Base-de-donn%C3%A9es).
 6. **Rust seulement si la WebView ne sait pas faire.**
 7. **Secrets** : identifiants et jetons dans le trousseau, jamais dans la base, un store ou un journal.
 
@@ -77,4 +77,4 @@ Les délais sont des constantes dans `account-manager.ts` : `SYNC_INTERVAL` (30 
 
 ## Données
 
-Le schéma (`src/database/schema.ts`) contient les tables des comptes et services, de la synchronisation, des données scolaires et des moyennes. Chaque table de données porte `service_id` avec une clé étrangère en cascade : retirer un service ou un compte supprime ses données. Le détail est dans [Base de données]().
+Le schéma (`src/database/schema.ts`) contient les tables des comptes et services, de la synchronisation, des données scolaires et des moyennes. Chaque table de données porte `service_id` avec une clé étrangère en cascade : retirer un service ou un compte supprime ses données. Le détail est dans [Base de données](https://github.com/PierideApp/Pieride/wiki/Base-de-donn%C3%A9es).
