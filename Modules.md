@@ -35,7 +35,7 @@ Dans **Paramètres > Barre latérale**, pour le compte affiché :
 - tu **réordonnes** les modules. Un module reste dans son groupe : les modules principaux restent avec les principaux, ceux de la vie scolaire avec la vie scolaire ;
 - tu **masques** un module. Il disparaît de la barre latérale et de la navigation. Si tu masques la page que tu regardes, Piéride affiche « Page introuvable » : reviens à l'Accueil.
 
-Les raccourcis `Ctrl/⌘ 1` à `9` suivent cet ordre. Voir [Raccourcis clavier](https://github.com/PierideApp/Pieride/wiki/Raccourcis-clavier).
+Les raccourcis `Ctrl/⌘ + 1` à `9` suivent cet ordre. Voir [Raccourcis clavier](https://github.com/PierideApp/Pieride/wiki/Raccourcis-clavier).
 
 ## Pastilles
 
