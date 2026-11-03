@@ -12,10 +12,10 @@ Sous Windows et Linux, `Ctrl` et sous macOS, `⌘/command`.
 
 `Ctrl/⌘ + K` ouvre une fenêtre où tu tapes ce que tu cherches. Elle propose :
 
-- d'aller à un module ;
-- d'ouvrir une tâche, une note, un cours ou une actualité **déjà enregistrés** sur ton poste ;
-- d'ouvrir une section des Paramètres ;
-- de synchroniser, ou de changer de compte.
+- d'aller à un module
+- d'ouvrir une tâche, une note, un cours ou une actualité **déjà enregistrés** sur ton poste
+- d'ouvrir une section des Paramètres
+- de synchroniser, ou de changer de compte
 
 La recherche est **exacte** : chaque mot tapé doit apparaître dans l'élément. Les accents et les majuscules ne comptent pas. Une faute de frappe ne trouve rien. Les cours et devoirs d'une semaine jamais synchronisée ne sont pas trouvés : Piéride ne les demande pas au service pour la recherche.
 
