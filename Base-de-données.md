@@ -41,7 +41,7 @@ Au démarrage, `src/database/migrate.ts` applique les migrations pas encore pass
 
 - **Aucun secret dans la base** : identifiants et jetons vont dans le trousseau.
 - Chaque connexion refuse `ATTACH` (donc `VACUUM INTO`) : le front ne peut ni lire ni créer un autre fichier que `pieride.db`.
-- La base n'est **pas chiffrée** dans la première version (décision prise, voir [Confidentialité et sécurité](Confidentialite-et-securite)).
+- La base n'est **pas chiffrée** dans la première version (décision prise, voir [Confidentialité et sécurité](https://github.com/PierideApp/Pieride/wiki/Confidentialit%C3%A9-et-s%C3%A9curis%C3%A9)).
 
 ## Tests
 
