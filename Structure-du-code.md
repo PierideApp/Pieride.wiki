@@ -28,7 +28,7 @@ Chaque dossier de `src/` contient un `README.md` qui décrit son rôle. Lis-le a
 | Changer une donnée stockée           | `src/database/schema.ts`                                                              |
 | Ajouter un bouton, un menu, un champ | `src/components/` (le kit existe peut-être déjà)                                      |
 | Ajouter une commande Rust            | `src-tauri/src/` et `src-tauri/capabilities/`                                         |
-| Ajouter un texte                     | `src/locales/fr.json` et `en.json` ([Conventions et qualité]())                       |
+| Ajouter un texte                     | `src/locales/fr.json` et `en.json` ([Conventions et qualité](https://github.com/PierideApp/Pieride/wiki/Conventions-et-qualit%C3%A9))                       |
 | Changer le thème                     | `src/styles/theme.scss`                                                               |
 | Lire le journal de l'app             | `src/lib/log.ts`                                                                      |
 | Voir les données fictives            | `src/services/mock/` (développement seulement)                                        |
