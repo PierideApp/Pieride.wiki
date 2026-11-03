@@ -1,4 +1,4 @@
-Ouvre les Paramètres avec `Ctrl/⌘ ,`. Ils occupent toute la fenêtre : les catégories sont à gauche, et `Échap` premet de fermer la page des paramètres.
+Ouvre les Paramètres avec `Ctrl/⌘ + ,`. Ils occupent toute la fenêtre : les catégories sont à gauche, et `Échap` premet de fermer la page des paramètres.
 
 > **À savoir** : certains réglages sont enregistrés mais n'ont pas encore d'effet visible, car les pages qui les liront arrivent avec les prochaines étapes. Ils sont marqués dans la section concernée ci-dessous et listés dans nos points connus.
 
@@ -23,7 +23,7 @@ Ouvre les Paramètres avec `Ctrl/⌘ ,`. Ils occupent toute la fenêtre : les ca
 
 ## Piéride
 
-- **Confidentialité** : où sont tes données, et ce que l'app envoie (voir [Confidentialité et sécurité]()).
+- **Confidentialité** : où sont tes données, et ce que l'app envoie (voir [Confidentialité et sécurité](https://github.com/PierideApp/Pieride/wiki/Confidentialit%C3%A9-et-s%C3%A9curis%C3%A9)).
 - **Notes de version** : le contenu de chaque version, quand les premières versions seront publiées.
 - **À propos** : la version installée, la licence et les crédits.
 - **Développeur** : le journal de l'app, copiable pour un signalement de bug. En développement seulement, les données fictives (voir [Installation](https://github.com/PierideApp/Pieride/wiki/Installation)).
