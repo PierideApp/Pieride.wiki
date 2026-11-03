@@ -22,15 +22,14 @@ Cette documentation s'adresse à deux publics : **toi qui utilises Piéride** et
 ## Pour contribuer
 
 - [Contribuer](https://github.com/PierideApp/Pieride/wiki/Contribuer) : Issues, branches, commits, reviews
-- [Architecture]() : Les couches de l'application et leurs règles
-- [Structure du code]() : Où trouver quoi ?
-- [Ajouter un service]()
-- [Ajouter un module]()
-- [Base de données]() : Schéma, migrations
-- [Tauri et Rust]() : Commandes, permissions, réseau
-- [Conventions et qualité]() : Typescript, React, styles, traductions, tests
+- [Architecture](https://github.com/PierideApp/Pieride/wiki/Architecture) : Les couches de l'application et leurs règles
+- [Structure du code](https://github.com/PierideApp/Pieride/wiki/Structure-du-code) : Où trouver quoi ?
+- [Ajouter un service](https://github.com/PierideApp/Pieride/wiki/Ajouter-un-service)
+- [Ajouter un module](https://github.com/PierideApp/Pieride/wiki/Ajouter-un-module)
+- [Base de données](https://github.com/PierideApp/Pieride/wiki/Base-de-donn%C3%A9es) : Schéma, migrations
+- [Tauri et Rust](https://github.com/PierideApp/Pieride/wiki/Tauri-et-Rust) : Commandes, permissions, réseau
+- [Conventions et qualité](https://github.com/PierideApp/Pieride/wiki/Conventions-et-qualit%C3%A9) : Typescript, React, styles, traductions, tests
 
 ## Référence
 
-- [Feuille de route]()
-- [Licence et crédits]() 
+- [Licence et crédits](https://github.com/PierideApp/Pieride/wiki/Licence-et-cr%C3%A9dits) 
