@@ -12,7 +12,7 @@ Cette documentation s'adresse à deux publics : **toi qui utilises Piéride** et
 - [Premiers pas](https://github.com/PierideApp/Pieride/wiki/Premiers-pas) : Créer ton premier compte, connecter PRONOTE
 - [Comptes et service](https://github.com/PierideApp/Pieride/wiki/Comptes-et-services) : Plusieurs comptes, reconnexion, suppression
 - [Modules](https://github.com/PierideApp/Pieride/wiki/Modules) : Ce que fait chaque page de la barre latérale
-- [Paramètres]() : Toutes les catégories
+- [Paramètres](https://github.com/PierideApp/Pieride/wiki/Param%C3%A8tres) : Toutes les catégories
 - [Raccourcis clavier]()
 - [Synchronisation et hors ligne]()
 - [Confidentialité et sécurité]() : Où sont tes données, ce qui sort de ton ordinateur
