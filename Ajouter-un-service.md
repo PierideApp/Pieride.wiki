@@ -60,7 +60,7 @@ Si l'adresse change d'un compte à l'autre (comme une instance PRONOTE ou une UR
 ## 5. Les données
 
 - Si le service fournit une capacité déjà présente (`TIMETABLE`, `HOMEWORK`, `GRADES`, `NEWS`, `ATTENDANCE`), les tables existent déjà.
-- Sinon, il faut une **migration** : voir [Base de données](Base-de-donnees). Chaque table porte `service_id`.
+- Sinon, il faut une **migration** : voir [Base de données](https://github.com/PierideApp/Pieride/wiki/Base-de-donn%C3%A9es). Chaque table porte `service_id`.
 - Pour qu'une capacité soit synchronisée, ajoute-la à la liste `SYNCED` de `account-manager.ts`.
 
 ## 6. Les secrets
