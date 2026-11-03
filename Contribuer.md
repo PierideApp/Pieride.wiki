@@ -55,7 +55,7 @@ Avant la relecture, vérifie la liste :
 - **Secrets** : identifiants et jetons uniquement dans le trousseau.
 - **Textes** : tout texte affiché passe par i18next, au moins en français.
 
-Le détail des conventions de code est dans [Conventions et qualité]().
+Le détail des conventions de code est dans [Conventions et qualité](https://github.com/PierideApp/Pieride/wiki/Conventions-et-qualit%C3%A9).
 
 ## Le style
 
