@@ -73,4 +73,4 @@ cargo test
 
 ## Problèmes à l'installation
 
-Voir [Dépannage](Depannage).
+Voir [Dépannage](https://github.com/PierideApp/Pieride/wiki/D%C3%A9pannage).
