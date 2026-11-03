@@ -4,7 +4,7 @@
 - Un **service** est une source de données : PRONOTE, ÉcoleDirecte, un calendrier iCal, une cantine.
 - Un **compte lié à des services** réunit une personne et ses services. Par exemple : Camille avec PRONOTE et TurboSelf.
 
-La barre latérale change avec le compte affiché : seules les pages que ses services savent remplir apparaissent (voir [Modules]()).
+La barre latérale change avec le compte affiché : seules les pages que ses services savent remplir apparaissent (voir [Modules](https://github.com/PierideApp/Pieride/wiki/Modules)).
 
 ## Changer de compte
 
@@ -29,4 +29,4 @@ Si la suppression des identifiants échoue (trousseau bloqué, par exemple), Pi�
 
 ## Où sont les identifiants ?
 
-Nulle part ailleurs que dans le trousseau du système. Ils n'apparaissent ni dans la base locale, ni dans les réglages, ni dans le journal. Voir [Confidentialité et sécurité]().
+Nulle part ailleurs que dans le trousseau du système. Ils n'apparaissent ni dans la base locale, ni dans les réglages, ni dans le journal. Voir [Confidentialité et sécurité](https://github.com/PierideApp/Pieride/wiki/Confidentialit%C3%A9-et-s%C3%A9curis%C3%A9).
