@@ -13,7 +13,7 @@ Piéride prend en charge les **élèves** pour l'instant. Les comptes parents et
 | iCal, TurboSelf, ARD, Izly, Alise           | pas encore proposés           |
 | Compte hors ligne                           | disponible, sans service      |
 
-Un **compte hors ligne** n'a aucun service. Il affiche l'Accueil et les événements crées. Tu peux lier un service plus tard.
+Un **compte hors ligne** n'a aucun service. Il affiche l'Accueil et les événements créés. Tu peux lier un service plus tard.
 
 ## 3. Connecter PRONOTE
 

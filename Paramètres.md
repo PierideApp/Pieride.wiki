@@ -1,4 +1,4 @@
-Ouvre les Paramètres avec `Ctrl/⌘ + ,`. Ils occupent toute la fenêtre : les catégories sont à gauche, et `Échap` premet de fermer la page des paramètres.
+Ouvre les Paramètres avec `Ctrl/⌘ + ,`. Ils occupent toute la fenêtre : les catégories sont à gauche, et `Échap` permet de fermer la page des paramètres.
 
 > **À savoir** : certains réglages sont enregistrés mais n'ont pas encore d'effet visible, car les pages qui les liront arrivent avec les prochaines étapes. Ils sont marqués dans la section concernée ci-dessous et listés dans nos points connus.
 

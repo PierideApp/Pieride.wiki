@@ -28,7 +28,7 @@ Système
 - Les **stores** Zustand gardent les réglages (enregistrés dans le stockage de la WebView), le fond d'écran, le compte affiché et l'état de synchronisation. Aucun secret n'y entre.
 - Le **kit de composants** (`src/components`) ne lit aucune donnée scolaire.
 
-### Coeur métier
+### Cœur métier
 
 - L'**AccountManager** (`src/services/account-manager.ts`) est le **point d'entrée unique** des données. Il choisit le service qui fournit une capacité, appelle le plugin, enregistre le résultat dans la base, et se replie sur le cache si le service échoue.
 - Chaque **service** est un plugin (`SchoolServicePlugin`) qui déclare ses capacités. Ses mappers transforment les réponses du service en **modèles communs** (`src/services/shared/models.ts`).
