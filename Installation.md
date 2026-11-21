@@ -41,6 +41,17 @@ Si `corepack enable pnpm` échoue sous Node 25 ou plus, installe Corepack d'abor
 
 `pnpm tauri dev` lance l'interface avec Vite et ouvre la fenêtre. La première compilation Rust est longue.
 
+### Instructions d'installations Linux
+**Pour les utilisateurs utilisant le format de fichier AppImage**
+Il est nécéssaire de rendre ce fichier exécutable, vous pouvez le faire de deux manières différentes :
+1. Graphiquement :
+Faites un clic droit sur le fichier > Propriétés > onglet Permissions > cochez Autoriser l'exécution du fichier comme un programme.
+
+2. Par ligne de commande :
+Ouvrez un terminal et tapez la commande suivante :
+`chmod +x NomDuFichier.AppImage`
+
+
 ### Données de test sans compte scolaire
 
 Crée un compte hors ligne au premier lancement, puis ouvre **Paramètres > Piéride > Développeur** et clique sur **Attacher et remplir**. Des données fictives apparaissent (emploi du temps, devoirs, notes). Cette option n'existe qu'en développement : elle n'est pas dans l'app publiée.
