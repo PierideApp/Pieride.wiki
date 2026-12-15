@@ -65,7 +65,7 @@ Si l'adresse change d'un compte à l'autre (comme une instance PRONOTE ou une UR
 
 ## 6. Les secrets
 
-Identifiants, mots de passe, jetons et cookies vont **uniquement** dans le trousseau, via `saveSecret` et la commande `secret_*`. Ils ne sont jamais écrits dans SQLite, un store, un journal, une capture ou une fixture de test.
+Identifiants, jetons et cookies vont **uniquement** dans le trousseau, via `saveSecret` et la commande `secret_*`. Le **mot de passe** n'est jamais gardé, pas même dans le trousseau : il sert une fois, à obtenir le jeton. Rien de tout cela n'est écrit dans SQLite, un store, un journal, une capture ou une fixture de test.
 
 ## 7. Les tests
 
