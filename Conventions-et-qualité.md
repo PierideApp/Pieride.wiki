@@ -67,7 +67,8 @@ Si ton changement touche l'interface, lance l'app (`pnpm tauri dev`) et regarde 
 
 Un changement qui enfreint ces règles est **arrêté**, pas livré.
 
-- Identifiants, mots de passe, jetons, cookies : **uniquement** dans le trousseau, via la commande Rust. Jamais dans SQLite, les stores, `localStorage`, les journaux, les messages d'erreur, les captures ou les fixtures.
+- Identifiants, jetons, cookies : **uniquement** dans le trousseau, via la commande Rust. Jamais dans SQLite, les stores, `localStorage`, les journaux, les messages d'erreur, les captures ou les fixtures.
+- Mot de passe : **jamais gardé**, pas même dans le trousseau, ni écrit dans un journal ou une erreur. Un formulaire l'utilise une fois, le vide dès l'envoi et ne garde que le jeton.
 - Journaux : masquer les jetons, les URL avec authentification et les corps des requêtes de connexion.
 - Réseau : tout passe par `tauri-plugin-http`, en HTTPS, domaines au plus juste. Ne jamais élargir une permission sans le signaler.
 - HTML venant des services (actualités, devoirs) : nettoyé avant affichage. Jamais de `dangerouslySetInnerHTML` brut.
